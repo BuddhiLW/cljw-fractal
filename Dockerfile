@@ -10,8 +10,8 @@
 
 # --- Stage 1: fetch + verify the cljw release binary ---
 FROM debian:bookworm-slim AS cljw
-ARG CLJW_VERSION=v1.15.9
-ARG CLJW_SHA256=5e78d365f7fa171eb3e8deef4bb255c8b548843ab23b2c340b79de160e2ee4db
+ARG CLJW_VERSION=v1.15.10
+ARG CLJW_SHA256=cf018658b69086aeb999e3734ef63cd6700c365f59307c7ee751d61a010c90cd
 RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates curl && rm -rf /var/lib/apt/lists/*
 WORKDIR /dl
